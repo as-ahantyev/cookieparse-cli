@@ -1,0 +1,13 @@
+{
+  "name": "cookieparse-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Parse Set-Cookie headers into a table or JSONL stream.",
+  "author": "Cole Foster",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/parse.test.ts tests/cli.test.ts",
+    "start": "node --experimental-strip-types src/cli.ts"
+  }
+}
